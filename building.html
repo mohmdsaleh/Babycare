@@ -85,7 +85,7 @@
 
     /* ═══════════ مفتاح العرض ═══════════ */
   .view-toggle{
-    display:flex;gap:5px;
+    display:grid;grid-template-columns:1fr 1fr;gap:5px;
     background:#e2e8f0;padding:5px;border-radius:14px;
     margin-bottom:14px;
   }
@@ -108,6 +108,12 @@
   }
   .view-toggle .expenses-nav-btn:active{
     transform:scale(.97);background:#fee2e2;
+  }
+  .view-toggle .water-nav-btn{
+    background:#e3fafc;color:#0b7285;
+  }
+  .view-toggle .water-nav-btn:active{
+    transform:scale(.97);background:#c5f0f5;
   }
 
   /* ═══════════ عرض الدفعات ═══════════ */
@@ -364,6 +370,7 @@
     <button type="button" data-view="table" class="active">📋 الجدول</button>
     <button type="button" data-view="details">📅 التفاصيل</button>
     <button type="button" class="expenses-nav-btn" onclick="location.href='expenses.html'">💰 المصاريف</button>
+    <button type="button" class="water-nav-btn" onclick="location.href='water.html'">💧 مراقبة الماء</button>
   </div>
 
   <div id="contentArea"></div>
